@@ -1,5 +1,7 @@
 # ChainBeeT / PhiEditer / Phinity / osu!mania 转换工具
 
+![alt text](image.png)
+
 ## 前言
 
 - 为什么我需要做这个？
